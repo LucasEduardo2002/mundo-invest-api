@@ -33,7 +33,7 @@ API desenvolvida em Python para o teste técnico da EWZ Capital. O sistema geren
 
     uvicorn app.main:app --reload
     
-    # A API estará rodando em http://127.0.0.1:8000. Você pode acessar a documentação interativa automática (Swagger) em http://127.0.0.1:8000/docs.
+    ### A API estará rodando em http://127.0.0.1:8000. Você pode acessar a documentação interativa automática (Swagger) em http://127.0.0.1:8000/docs.
 
 
 ## Como Rodar os Testes
